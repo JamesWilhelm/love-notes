@@ -1,0 +1,2 @@
+{"name":"Love Notes","short_name":"Love Notes","description":"A tiny private mailbox for two.","id":"./","start_url":"./","scope":"./","display":"standalone","background_color":"#FFC4CF","theme_color":"#FFC4CF",
+"icons":[{"src":"icon-192.png","sizes":"192x192","type":"image/png"},{"src":"icon-512.png","sizes":"512x512","type":"image/png"},{"src":"icon-512.png","sizes":"512x512","type":"image/png","purpose":"maskable"}]}
